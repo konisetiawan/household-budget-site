@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="description" content="A warm, clear household budget and family spending ledger.">
+  <title>Hearth Ledger — Household Budget</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="#/" aria-label="Hearth Ledger home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 19.5 20 7l15 12.5v15H5z"/><path d="M15 34V21h10v13M3 20 20 5l17 15"/><path d="M20 13c-4 3-3 7 0 9 3-2 4-6 0-9Z"/></svg></span>
+        <span><strong>Hearth Ledger</strong><small>YOUR HOME, IN BALANCE</small></span>
+      </a>
+      <span class="household-label"><span class="household-dot"></span> Family household <span class="label-divider">·</span> 4 members</span>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#/">Dashboard</a><a href="#/transactions">Transactions</a><a href="#/budgets">Budgets</a><a href="#/bills">Bills</a><a href="#/goals">Goals</a><a href="#/reports">Reports</a>
+    </nav>
+  </header>
+  <main id="app" class="main-content" aria-live="polite"></main>
+  <footer class="site-footer">
+    <div><span class="footer-brand">Hearth Ledger</span><span>Made for the everyday work of making a home.</span></div>
+    <button class="reset-button" id="reset-demo" type="button">Reset demo data</button>
+  </footer>
+</body>
+</html>
